@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "id": "tiktools.toolchain",
-  "name": "TikTools Toolchain",
+  "name": "RemakeLive Studio Toolchain",
   "version": "4.7.0",
   "publisher": "tiktools",
   "license": "MIT",

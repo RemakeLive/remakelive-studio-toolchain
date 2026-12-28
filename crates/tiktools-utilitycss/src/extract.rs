@@ -465,7 +465,7 @@ fn extract_class_constants(content: &str, candidates: &mut Vec<CandidateInput>) 
     }
 }
 
-/// Static extraction surfaces understood by the TikTools adapter.
+/// Static extraction surfaces understood by the RemakeLive Studio adapter.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum StaticExtractionMode {
     /// HTML-like templates: class attributes/bindings plus `_CLASSES` constants.
@@ -474,7 +474,7 @@ pub enum StaticExtractionMode {
     ConstantsOnly,
 }
 
-/// Extracts only statically declared utility candidates supported by TikTools.
+/// Extracts only statically declared utility candidates supported by RemakeLive Studio.
 ///
 /// Generic full-text scanning sees ordinary TypeScript (`foo?.bar`, SVG path
 /// data, object keys) as Tailwind-like variant syntax and correctly reports it

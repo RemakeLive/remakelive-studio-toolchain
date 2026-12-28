@@ -4,7 +4,7 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 rust-version.workspace = true
-description = "Build-time utility CSS compiler tool for TikTools plugin and widget surfaces"
+description = "Build-time utility CSS compiler tool for RemakeLive Studio plugin and widget surfaces"
 publish = false
 
 [dependencies]

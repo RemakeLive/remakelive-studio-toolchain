@@ -4,7 +4,7 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 rust-version.workspace = true
-description = "Heavy Vue SFC and utility CSS compiler for TikTools plugin artifacts"
+description = "Heavy Vue SFC and utility CSS compiler for RemakeLive Studio plugin artifacts"
 publish = false
 
 [dependencies]

@@ -1,4 +1,4 @@
-//! Build-time utility CSS compilation for TikTools browser surfaces.
+//! Build-time utility CSS compilation for RemakeLive Studio browser surfaces.
 //!
 //! The compiler stays in Rust and the filesystem is deliberately outside the
 //! upstream compiler facade: this crate only discovers deterministic source

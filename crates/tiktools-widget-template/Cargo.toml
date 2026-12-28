@@ -4,7 +4,7 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 rust-version.workspace = true
-description = "Restricted Vue template validation and compilation for TikTools widgets"
+description = "Restricted Vue template validation and compilation for RemakeLive Studio widgets"
 publish = false
 
 [dependencies]

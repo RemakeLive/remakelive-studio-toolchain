@@ -4,7 +4,7 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 rust-version.workspace = true
-description = "Small typed contract shared by TikTools hosts and the out-of-process widget toolchain"
+description = "Small typed contract shared by RemakeLive Studio hosts and the out-of-process widget toolchain"
 publish = false
 
 [dependencies]
